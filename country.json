@@ -1,0 +1,951 @@
+{
+  "name": "Hungary",
+  "slug": "hungary",
+  "iso2": "HU",
+  "accent": "#436F4D",
+  "capital": "Budapest",
+  "officialName": "Magyarország",
+  "tagline": "Budapest and the vármegyék, through Péter Magyar's TISZA government.",
+  "population": "About 9.6 million",
+  "departmentsOnline": 16,
+  "languages": [
+    "Hungarian"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "The Magyar government that took office on 13 May 2026, not the previous Orbán cabinet.",
+    "Vármegye, járás and municipality.",
+    "The health ministry and the children-and-education ministry are separate."
+  ],
+  "priorityServices": [
+    "miniszterelnokseg",
+    "kulgazdasag",
+    "belugy",
+    "penzugy",
+    "gazdasag",
+    "igazsagugy"
+  ],
+  "nationalFocus": "Keep health and children-and-education as the two deep desks of the May 2026 government.",
+  "geo": {
+    "levels": [
+      "Vármegye",
+      "Járás",
+      "Település"
+    ],
+    "regions": [
+      {
+        "name": "Budapest",
+        "districts": [
+          {
+            "name": "Budapest",
+            "areas": [
+              "Belváros-Lipótváros",
+              "Erzsébetváros",
+              "Újbuda",
+              "Óbuda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pest",
+        "districts": [
+          {
+            "name": "Érdi járás",
+            "areas": [
+              "Érd",
+              "Diósd"
+            ]
+          },
+          {
+            "name": "Gödöllői járás",
+            "areas": [
+              "Gödöllő",
+              "Veresegyház"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Baranya",
+        "districts": [
+          {
+            "name": "Pécsi járás",
+            "areas": [
+              "Pécs",
+              "Kozármisleny"
+            ]
+          },
+          {
+            "name": "Mohácsi járás",
+            "areas": [
+              "Mohács",
+              "Bóly"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Győr-Moson-Sopron",
+        "districts": [
+          {
+            "name": "Győri járás",
+            "areas": [
+              "Győr",
+              "Abda"
+            ]
+          },
+          {
+            "name": "Soproni járás",
+            "areas": [
+              "Sopron",
+              "Fertőd"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hajdú-Bihar",
+        "districts": [
+          {
+            "name": "Debreceni járás",
+            "areas": [
+              "Debrecen",
+              "Hajdúszoboszló"
+            ]
+          },
+          {
+            "name": "Berettyóújfalui járás",
+            "areas": [
+              "Berettyóújfalu",
+              "Biharkeresztes"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Csongrád-Csanád",
+        "districts": [
+          {
+            "name": "Szegedi járás",
+            "areas": [
+              "Szeged",
+              "Sándorfalva"
+            ]
+          },
+          {
+            "name": "Hódmezővásárhelyi járás",
+            "areas": [
+              "Hódmezővásárhely",
+              "Mindszent"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Szabolcs-Szatmár-Bereg",
+        "districts": [
+          {
+            "name": "Nyíregyházi járás",
+            "areas": [
+              "Nyíregyháza",
+              "Nyírtelek"
+            ]
+          },
+          {
+            "name": "Fehérgyarmati járás",
+            "areas": [
+              "Fehérgyarmat",
+              "Csenger"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister, leading a TISZA majority in the National Assembly since May 2026, heads the government.",
+  "executive": "President András Baka is head of state. Prime Minister Péter Magyar has led the TISZA government since 13 May 2026, with deputies Anita Orbán and Bálint Ruff. Viktor Orbán leads the opposition. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Hungary services for Prime Minister Péter Magyar's May 2026 government: health, children and education, and the living-environment ministry, across the vármegyék and Budapest.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Magyar_government",
+    "https://kormany.hu/"
+  ],
+  "ministries": [
+    {
+      "slug": "miniszterelnokseg",
+      "name": "Miniszterelnökség (Prime Minister's Office)",
+      "description": "Miniszterelnökség (Prime Minister's Office) is the desk residents of Magyarország use for Kormányhatározat, Kormányzati tájékoztató, and Beadvány a Miniszterelnökségre. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Kormányhatározat",
+          "description": "Kormányhatározat is a live service of Miniszterelnökség (Prime Minister's Office). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kormányzati tájékoztató",
+          "description": "Kormányzati tájékoztató is a live service of Miniszterelnökség (Prime Minister's Office). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Beadvány a Miniszterelnökségre",
+          "description": "Beadvány a Miniszterelnökségre is a live service of Miniszterelnökség (Prime Minister's Office). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kormányhatározat file was sent back because the name on the form does not match the civil register used by Miniszterelnökség (Prime Minister's Office).",
+        "The receipt for Kormányzati tájékoztató is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Beadvány a Miniszterelnökségre without travelling twice."
+      ],
+      "documentTips": [
+        "For Kormányhatározat, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Kormányzati tájékoztató, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kormányhatározat",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Miniszterelnökség (Prime Minister's Office). Ask whether Kormányhatározat is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kormányhatározat with the name and date already held for Kormányzati tájékoztató."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Beadvány a Miniszterelnökségre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kulgazdasag",
+      "name": "Külügyminisztérium (Foreign Affairs)",
+      "description": "Külügyminisztérium (Foreign Affairs) is the desk residents of Magyarország use for Magyar útlevél, Apostille, and Konzuli nyilvántartás. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Magyar útlevél",
+          "description": "Magyar útlevél is a live service of Külügyminisztérium (Foreign Affairs). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Külügyminisztérium (Foreign Affairs). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Konzuli nyilvántartás",
+          "description": "Konzuli nyilvántartás is a live service of Külügyminisztérium (Foreign Affairs). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Magyar útlevél file was sent back because the name on the form does not match the civil register used by Külügyminisztérium (Foreign Affairs).",
+        "The receipt for Apostille is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Konzuli nyilvántartás without travelling twice."
+      ],
+      "documentTips": [
+        "For Magyar útlevél, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostille, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Magyar útlevél",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Külügyminisztérium (Foreign Affairs). Ask whether Magyar útlevél is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Magyar útlevél with the name and date already held for Apostille."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Konzuli nyilvántartás."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "belugy",
+      "name": "Belügyminisztérium (Interior)",
+      "description": "Belügyminisztérium (Interior) is the desk residents of Magyarország use for Személyazonosító igazolvány, Lakcímkártya, and Erkölcsi bizonyítvány. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Személyazonosító igazolvány",
+          "description": "Személyazonosító igazolvány is a live service of Belügyminisztérium (Interior). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lakcímkártya",
+          "description": "Lakcímkártya is a live service of Belügyminisztérium (Interior). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Erkölcsi bizonyítvány",
+          "description": "Erkölcsi bizonyítvány is a live service of Belügyminisztérium (Interior). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Személyazonosító igazolvány file was sent back because the name on the form does not match the civil register used by Belügyminisztérium (Interior).",
+        "The receipt for Lakcímkártya is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Erkölcsi bizonyítvány without travelling twice."
+      ],
+      "documentTips": [
+        "For Személyazonosító igazolvány, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Lakcímkártya, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Személyazonosító igazolvány",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Belügyminisztérium (Interior). Ask whether Személyazonosító igazolvány is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Személyazonosító igazolvány with the name and date already held for Lakcímkártya."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Erkölcsi bizonyítvány."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "penzugy",
+      "name": "Pénzügyminisztérium (Finance)",
+      "description": "Pénzügyminisztérium (Finance) is the desk residents of Magyarország use for SZJA-bevallás, Adóigazolás, and NAV ügyintézés. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "SZJA-bevallás",
+          "description": "SZJA-bevallás is a live service of Pénzügyminisztérium (Finance). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Adóigazolás",
+          "description": "Adóigazolás is a live service of Pénzügyminisztérium (Finance). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "NAV ügyintézés",
+          "description": "NAV ügyintézés is a live service of Pénzügyminisztérium (Finance). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A SZJA-bevallás file was sent back because the name on the form does not match the civil register used by Pénzügyminisztérium (Finance).",
+        "The receipt for Adóigazolás is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts NAV ügyintézés without travelling twice."
+      ],
+      "documentTips": [
+        "For SZJA-bevallás, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Adóigazolás, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SZJA-bevallás",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Pénzügyminisztérium (Finance). Ask whether SZJA-bevallás is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for SZJA-bevallás with the name and date already held for Adóigazolás."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about NAV ügyintézés."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gazdasag",
+      "name": "Gazdaságért és energiáért felelős minisztérium (Economy and Energy)",
+      "description": "Gazdaságért és energiáért felelős minisztérium (Economy and Energy) is the desk residents of Magyarország use for Cégbejegyzés, Energiacsatlakozás, and Beruházási támogatás. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Cégbejegyzés",
+          "description": "Cégbejegyzés is a live service of Gazdaságért és energiáért felelős minisztérium (Economy and Energy). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Energiacsatlakozás",
+          "description": "Energiacsatlakozás is a live service of Gazdaságért és energiáért felelős minisztérium (Economy and Energy). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Beruházási támogatás",
+          "description": "Beruházási támogatás is a live service of Gazdaságért és energiáért felelős minisztérium (Economy and Energy). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cégbejegyzés file was sent back because the name on the form does not match the civil register used by Gazdaságért és energiáért felelős minisztérium (Economy and Energy).",
+        "The receipt for Energiacsatlakozás is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Beruházási támogatás without travelling twice."
+      ],
+      "documentTips": [
+        "For Cégbejegyzés, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Energiacsatlakozás, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cégbejegyzés",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Gazdaságért és energiáért felelős minisztérium (Economy and Energy). Ask whether Cégbejegyzés is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cégbejegyzés with the name and date already held for Energiacsatlakozás."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Beruházási támogatás."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "igazsagugy",
+      "name": "Igazságügyi Minisztérium (Justice)",
+      "description": "Igazságügyi Minisztérium (Justice) is the desk residents of Magyarország use for Közjegyzői okirat, Jogsegély, and Cégkivonat. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Közjegyzői okirat",
+          "description": "Közjegyzői okirat is a live service of Igazságügyi Minisztérium (Justice). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Jogsegély",
+          "description": "Jogsegély is a live service of Igazságügyi Minisztérium (Justice). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Cégkivonat",
+          "description": "Cégkivonat is a live service of Igazságügyi Minisztérium (Justice). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Közjegyzői okirat file was sent back because the name on the form does not match the civil register used by Igazságügyi Minisztérium (Justice).",
+        "The receipt for Jogsegély is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Cégkivonat without travelling twice."
+      ],
+      "documentTips": [
+        "For Közjegyzői okirat, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Jogsegély, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Közjegyzői okirat",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Igazságügyi Minisztérium (Justice). Ask whether Közjegyzői okirat is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Közjegyzői okirat with the name and date already held for Jogsegély."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Cégkivonat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oktatas",
+      "name": "Gyermekekért és oktatásért felelős minisztérium (Children and Education)",
+      "description": "Gyermekekért és oktatásért felelős minisztérium (Children and Education) is the desk residents of Magyarország use for Óvodai beiratkozás, Érettségi, and Hallgatói ösztöndíj. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Óvodai beiratkozás",
+          "description": "Óvodai beiratkozás is a live service of Gyermekekért és oktatásért felelős minisztérium (Children and Education). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Érettségi",
+          "description": "Érettségi is a live service of Gyermekekért és oktatásért felelős minisztérium (Children and Education). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Hallgatói ösztöndíj",
+          "description": "Hallgatói ösztöndíj is a live service of Gyermekekért és oktatásért felelős minisztérium (Children and Education). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Óvodai beiratkozás file was sent back because the name on the form does not match the civil register used by Gyermekekért és oktatásért felelős minisztérium (Children and Education).",
+        "The receipt for Érettségi is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Hallgatói ösztöndíj without travelling twice."
+      ],
+      "documentTips": [
+        "For Óvodai beiratkozás, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Érettségi, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Óvodai beiratkozás",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Gyermekekért és oktatásért felelős minisztérium (Children and Education). Ask whether Óvodai beiratkozás is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Óvodai beiratkozás with the name and date already held for Érettségi."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Hallgatói ösztöndíj."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "egeszseg",
+      "name": "Egészségügyért felelős minisztérium (Health)",
+      "description": "Egészségügyért felelős minisztérium (Health) is the desk residents of Magyarország use for TAJ-kártya, Háziorvosi bejelentkezés, and Oltási igazolás. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "TAJ-kártya",
+          "description": "TAJ-kártya is a live service of Egészségügyért felelős minisztérium (Health). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Háziorvosi bejelentkezés",
+          "description": "Háziorvosi bejelentkezés is a live service of Egészségügyért felelős minisztérium (Health). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Oltási igazolás",
+          "description": "Oltási igazolás is a live service of Egészségügyért felelős minisztérium (Health). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A TAJ-kártya file was sent back because the name on the form does not match the civil register used by Egészségügyért felelős minisztérium (Health).",
+        "The receipt for Háziorvosi bejelentkezés is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Oltási igazolás without travelling twice."
+      ],
+      "documentTips": [
+        "For TAJ-kártya, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Háziorvosi bejelentkezés, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File TAJ-kártya",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Egészségügyért felelős minisztérium (Health). Ask whether TAJ-kártya is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for TAJ-kártya with the name and date already held for Háziorvosi bejelentkezés."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Oltási igazolás."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "honvedelem",
+      "name": "Honvédelmi Minisztérium (Defence)",
+      "description": "Honvédelmi Minisztérium (Defence) is the desk residents of Magyarország use for Sorkatonai ügy, Tartalékos nyilvántartás, and Veteránügy. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Sorkatonai ügy",
+          "description": "Sorkatonai ügy is a live service of Honvédelmi Minisztérium (Defence). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tartalékos nyilvántartás",
+          "description": "Tartalékos nyilvántartás is a live service of Honvédelmi Minisztérium (Defence). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Veteránügy",
+          "description": "Veteránügy is a live service of Honvédelmi Minisztérium (Defence). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Sorkatonai ügy file was sent back because the name on the form does not match the civil register used by Honvédelmi Minisztérium (Defence).",
+        "The receipt for Tartalékos nyilvántartás is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Veteránügy without travelling twice."
+      ],
+      "documentTips": [
+        "For Sorkatonai ügy, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tartalékos nyilvántartás, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sorkatonai ügy",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Honvédelmi Minisztérium (Defence). Ask whether Sorkatonai ügy is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Sorkatonai ügy with the name and date already held for Tartalékos nyilvántartás."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Veteránügy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "eletkornyezet",
+      "name": "Élő környezetért felelős minisztérium (Living Environment)",
+      "description": "Élő környezetért felelős minisztérium (Living Environment) is the desk residents of Magyarország use for Környezetvédelmi engedély, Hulladékgazdálkodás, and Természetvédelmi ügy. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Környezetvédelmi engedély",
+          "description": "Környezetvédelmi engedély is a live service of Élő környezetért felelős minisztérium (Living Environment). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Hulladékgazdálkodás",
+          "description": "Hulladékgazdálkodás is a live service of Élő környezetért felelős minisztérium (Living Environment). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Természetvédelmi ügy",
+          "description": "Természetvédelmi ügy is a live service of Élő környezetért felelős minisztérium (Living Environment). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Környezetvédelmi engedély file was sent back because the name on the form does not match the civil register used by Élő környezetért felelős minisztérium (Living Environment).",
+        "The receipt for Hulladékgazdálkodás is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Természetvédelmi ügy without travelling twice."
+      ],
+      "documentTips": [
+        "For Környezetvédelmi engedély, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Hulladékgazdálkodás, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Környezetvédelmi engedély",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Élő környezetért felelős minisztérium (Living Environment). Ask whether Környezetvédelmi engedély is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Környezetvédelmi engedély with the name and date already held for Hulladékgazdálkodás."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Természetvédelmi ügy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agrar",
+      "name": "Agrár- és élelmiszeripari minisztérium (Agriculture and Food Industry)",
+      "description": "Agrár- és élelmiszeripari minisztérium (Agriculture and Food Industry) is the desk residents of Magyarország use for Területalapú támogatás, Állatnyilvántartás, and Élelmiszer-vállalkozás engedélye. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Területalapú támogatás",
+          "description": "Területalapú támogatás is a live service of Agrár- és élelmiszeripari minisztérium (Agriculture and Food Industry). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Állatnyilvántartás",
+          "description": "Állatnyilvántartás is a live service of Agrár- és élelmiszeripari minisztérium (Agriculture and Food Industry). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Élelmiszer-vállalkozás engedélye",
+          "description": "Élelmiszer-vállalkozás engedélye is a live service of Agrár- és élelmiszeripari minisztérium (Agriculture and Food Industry). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Területalapú támogatás file was sent back because the name on the form does not match the civil register used by Agrár- és élelmiszeripari minisztérium (Agriculture and Food Industry).",
+        "The receipt for Állatnyilvántartás is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Élelmiszer-vállalkozás engedélye without travelling twice."
+      ],
+      "documentTips": [
+        "For Területalapú támogatás, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Állatnyilvántartás, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Területalapú támogatás",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Agrár- és élelmiszeripari minisztérium (Agriculture and Food Industry). Ask whether Területalapú támogatás is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Területalapú támogatás with the name and date already held for Állatnyilvántartás."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Élelmiszer-vállalkozás engedélye."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kozlekedes",
+      "name": "Közlekedésért és beruházásokért felelős minisztérium (Transport and Investment)",
+      "description": "Közlekedésért és beruházásokért felelős minisztérium (Transport and Investment) is the desk residents of Magyarország use for Vezetői engedély, Forgalmi engedély, and Közlekedési panasz. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "Vezetői engedély",
+          "description": "Vezetői engedély is a live service of Közlekedésért és beruházásokért felelős minisztérium (Transport and Investment). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Forgalmi engedély",
+          "description": "Forgalmi engedély is a live service of Közlekedésért és beruházásokért felelős minisztérium (Transport and Investment). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Közlekedési panasz",
+          "description": "Közlekedési panasz is a live service of Közlekedésért és beruházásokért felelős minisztérium (Transport and Investment). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Vezetői engedély file was sent back because the name on the form does not match the civil register used by Közlekedésért és beruházásokért felelős minisztérium (Transport and Investment).",
+        "The receipt for Forgalmi engedély is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Közlekedési panasz without travelling twice."
+      ],
+      "documentTips": [
+        "For Vezetői engedély, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Forgalmi engedély, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Vezetői engedély",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Közlekedésért és beruházásokért felelős minisztérium (Transport and Investment). Ask whether Vezetői engedély is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Vezetői engedély with the name and date already held for Forgalmi engedély."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Közlekedési panasz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "szocialis",
+      "name": "Szociális és családügyért felelős minisztérium (Social and Family Affairs)",
+      "description": "Szociális és családügyért felelős minisztérium (Social and Family Affairs) is the desk residents of Magyarország use for Családi pótlék, Gondozási díj, and Szociális ellátás. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Családi pótlék",
+          "description": "Családi pótlék is a live service of Szociális és családügyért felelős minisztérium (Social and Family Affairs). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Gondozási díj",
+          "description": "Gondozási díj is a live service of Szociális és családügyért felelős minisztérium (Social and Family Affairs). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Szociális ellátás",
+          "description": "Szociális ellátás is a live service of Szociális és családügyért felelős minisztérium (Social and Family Affairs). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Családi pótlék file was sent back because the name on the form does not match the civil register used by Szociális és családügyért felelős minisztérium (Social and Family Affairs).",
+        "The receipt for Gondozási díj is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Szociális ellátás without travelling twice."
+      ],
+      "documentTips": [
+        "For Családi pótlék, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Gondozási díj, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Családi pótlék",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Szociális és családügyért felelős minisztérium (Social and Family Affairs). Ask whether Családi pótlék is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Családi pótlék with the name and date already held for Gondozási díj."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Szociális ellátás."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kultura",
+      "name": "Társadalmi kapcsolatokért és kultúráért felelős minisztérium (Social Relations and Culture)",
+      "description": "Társadalmi kapcsolatokért és kultúráért felelős minisztérium (Social Relations and Culture) is the desk residents of Magyarország use for Kulturális támogatás, Műemléki ügy, and Civil pályázat. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Kulturális támogatás",
+          "description": "Kulturális támogatás is a live service of Társadalmi kapcsolatokért és kultúráért felelős minisztérium (Social Relations and Culture). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Műemléki ügy",
+          "description": "Műemléki ügy is a live service of Társadalmi kapcsolatokért és kultúráért felelős minisztérium (Social Relations and Culture). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Civil pályázat",
+          "description": "Civil pályázat is a live service of Társadalmi kapcsolatokért és kultúráért felelős minisztérium (Social Relations and Culture). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kulturális támogatás file was sent back because the name on the form does not match the civil register used by Társadalmi kapcsolatokért és kultúráért felelős minisztérium (Social Relations and Culture).",
+        "The receipt for Műemléki ügy is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Civil pályázat without travelling twice."
+      ],
+      "documentTips": [
+        "For Kulturális támogatás, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Műemléki ügy, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kulturális támogatás",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Társadalmi kapcsolatokért és kultúráért felelős minisztérium (Social Relations and Culture). Ask whether Kulturális támogatás is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kulturális támogatás with the name and date already held for Műemléki ügy."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Civil pályázat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "videk",
+      "name": "Terület- és vidékfejlesztési minisztérium (Regional and Rural Development)",
+      "description": "Terület- és vidékfejlesztési minisztérium (Regional and Rural Development) is the desk residents of Magyarország use for Vidékfejlesztési pályázat, Járási fejlesztés, and Önkormányzati támogatás. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Vidékfejlesztési pályázat",
+          "description": "Vidékfejlesztési pályázat is a live service of Terület- és vidékfejlesztési minisztérium (Regional and Rural Development). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Járási fejlesztés",
+          "description": "Járási fejlesztés is a live service of Terület- és vidékfejlesztési minisztérium (Regional and Rural Development). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Önkormányzati támogatás",
+          "description": "Önkormányzati támogatás is a live service of Terület- és vidékfejlesztési minisztérium (Regional and Rural Development). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Vidékfejlesztési pályázat file was sent back because the name on the form does not match the civil register used by Terület- és vidékfejlesztési minisztérium (Regional and Rural Development).",
+        "The receipt for Járási fejlesztés is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Önkormányzati támogatás without travelling twice."
+      ],
+      "documentTips": [
+        "For Vidékfejlesztési pályázat, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Járási fejlesztés, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Vidékfejlesztési pályázat",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Terület- és vidékfejlesztési minisztérium (Regional and Rural Development). Ask whether Vidékfejlesztési pályázat is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Vidékfejlesztési pályázat with the name and date already held for Járási fejlesztés."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Önkormányzati támogatás."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tudomany",
+      "name": "Tudományért és technológiáért felelős minisztérium (Science and Technology)",
+      "description": "Tudományért és technológiáért felelős minisztérium (Science and Technology) is the desk residents of Magyarország use for Kutatási pályázat, Innovációs támogatás, and Felsőoktatási akkreditáció. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "Kutatási pályázat",
+          "description": "Kutatási pályázat is a live service of Tudományért és technológiáért felelős minisztérium (Science and Technology). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Innovációs támogatás",
+          "description": "Innovációs támogatás is a live service of Tudományért és technológiáért felelős minisztérium (Science and Technology). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Felsőoktatási akkreditáció",
+          "description": "Felsőoktatási akkreditáció is a live service of Tudományért és technológiáért felelős minisztérium (Science and Technology). The counter in Magyarország records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kutatási pályázat file was sent back because the name on the form does not match the civil register used by Tudományért és technológiáért felelős minisztérium (Science and Technology).",
+        "The receipt for Innovációs támogatás is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Felsőoktatási akkreditáció without travelling twice."
+      ],
+      "documentTips": [
+        "For Kutatási pályázat, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Innovációs támogatás, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kutatási pályázat",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Tudományért és technológiáért felelős minisztérium (Science and Technology). Ask whether Kutatási pályázat is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kutatási pályázat with the name and date already held for Innovációs támogatás."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Felsőoktatási akkreditáció."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
